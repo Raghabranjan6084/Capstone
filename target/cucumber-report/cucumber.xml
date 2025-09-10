@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="51.169" tests="4" skipped="0" failures="0" errors="0">
+<testcase classname="Checkout flow" name="Checkout with valid details" time="20.751">
+<system-out><![CDATA[
+Given user is on login page.................................................passed
+And user logs in with username "standard_user" and password "secret_sauce"..passed
+And user should be on inventory page........................................passed
+And user adds product "Sauce Labs Backpack" to cart.........................passed
+And user opens cart.........................................................passed
+And user clicks Checkout....................................................passed
+When user enters checkout details first name "Raghab" last name "Ranjan" postal code "800001".passed
+Then page URL should contain "checkout-step-two.html".......................passed
+]]></system-out>
+</testcase>
+<testcase classname="Inventory page interactions" name="Products displayed after login" time="7.685">
+<system-out><![CDATA[
+Given user is on login page.................................................passed
+And user logs in with username "standard_user" and password "secret_sauce"..passed
+And user should be on inventory page........................................passed
+Then inventory should contain product "Sauce Labs Backpack".................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login to Swag Labs" name="Successful login" time="6.986">
+<system-out><![CDATA[
+Given user is on login page.................................................passed
+When user logs in with username "standard_user" and password "secret_sauce".passed
+Then user should be on inventory page.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Basic UI checks" name="Login page UI elements visible" time="15.076">
+<system-out><![CDATA[
+Given user is on login page.................................................passed
+Then element "login_logo" should be visible.................................passed
+And element "user-name" should be visible...................................passed
+And element "password" should be visible....................................passed
+And element "login-button" should be visible................................passed
+]]></system-out>
+</testcase>
+</testsuite>
